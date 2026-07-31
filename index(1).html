@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk Salma 💙</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,sans-serif;background:linear-gradient(180deg,#02142e,#0a4c95,#83cfff);overflow:hidden;color:#fff}
+canvas{position:fixed;inset:0}.wrap{position:relative;z-index:2;height:100vh;display:flex;justify-content:center;align-items:center;padding:20px}
+.card{width:min(900px,95vw);background:rgba(255,255,255,.12);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.2);border-radius:28px;padding:28px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+h1{font:700 64px 'Dancing Script';margin:0;text-shadow:0 0 20px #bde8ff}.sub{opacity:.9;margin:8px 0 20px}
+.env{margin:20px auto;position:relative;width:520px;height:330px;max-width:90vw;cursor:pointer;transition:.6s}
+.base{position:absolute;inset:auto 0 0 0;height:100%;background:#66bbff;border-radius:0 0 18px 18px}
+.flap{position:absolute;border-left:260px solid transparent;border-right:260px solid transparent;border-top:180px solid #9bd9ff;transform-origin:top;transition:1s}
+.left{position:absolute;border-top:165px solid transparent;border-bottom:165px solid transparent;border-left:260px solid #7dcaff}
+.right{position:absolute;right:0;border-top:165px solid transparent;border-bottom:165px solid transparent;border-right:260px solid #59b4ff}
+.letter{position:absolute;left:20px;bottom:15px;width:480px;max-width:calc(90vw - 40px);height:290px;background:#fff;color:#234;padding:28px;border-radius:18px;transition:1.2s;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700}
+.open .flap{transform:rotateX(180deg)} .open .letter{transform:translateY(-330px)}
+.overlay{position:fixed;inset:0;background:rgba(2,15,40,.65);display:none;justify-content:center;align-items:center;padding:20px;z-index:5}
+.paper{background:white;color:#234;width:min(850px,95vw);height:min(88vh,900px);border-radius:24px;padding:40px;overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.paper h2{font:700 52px 'Dancing Script';text-align:center;color:#2c79c9;margin:0}
+#msg{white-space:pre-wrap;line-height:1.9;font-size:18px}
+button{margin-top:25px;padding:12px 26px;border:none;border-radius:999px;background:#5fb9ff;color:#fff;font-weight:700;cursor:pointer}
+</style></head>
+<body><canvas id=c></canvas>
+<div class=wrap><div class=card>
+<h1>Happy Just Friend Day</h1><div class=sub>🌸 1 August • Salma • No.1 In My Heart 💙</div>
+<div class="env" id=env><div class=flap></div><div class=base></div><div class=left></div><div class=right></div><div class=letter>💌 Klik Aku</div></div>
+<div>Kadang, sebuah pesan sederhana bisa menyimpan banyak rasa.</div>
+</div></div>
+<div class=overlay id=ov><div class=paper><h2>Untuk Salma 💙</h2><div id=msg></div><button onclick="ov.style.display='none'">Tutup Surat</button></div></div>
+<script>
+const txt=`HAIIIII Salmaaa!! 👋💙
+
+Happy Just Friend Day 🌸
+
+Makasihhh yaa udah teruss mau sama akuu walaupun belum ada hubungan apa-apa.
+
+Walaupun belum ada hubungan apa-apa, buat aku kamu tetap seseorang yang spesial dan selalu punya tempat di hati aku.
+
+Makasihhhh yaaa sayanggg. Tetap semangat ya jalanin hari-hari ini, jangan mudah menyerah.
+
+Kalau suatu saat kamu capek atau lagi banyak pikiran, aku siap kok jadi tempat cerita kamu, tempat yang bisa bikin kamu ngerasa nyaman dan aman.
+
+Aku bakal selalu ada buat nemenin langkah-langkah kecilmu dan mendukung semua mimpi yang lagi kamu perjuangin.
+
+Semoga kita selalu sehat, selalu diberi kebahagiaan, dan semoga semua doa baikmu satu per satu dikabulkan.
+
+Terima kasih sudah menjadi bagian dari hari-hariku.
+
+💙 No.1 In My Heart
+
+(Aku buat ini dari semalem 🌸)`;
+env.onclick=()=>{env.classList.add('open');setTimeout(()=>{ov.style.display='flex';let i=0;msg.textContent='';(function t(){if(i<txt.length){msg.textContent+=txt[i++];setTimeout(t,24);}})();},1200)}
+const x=c.getContext('2d');function rs(){c.width=innerWidth;c.height=innerHeight}rs();onresize=rs;let pts=[...Array(90)].map(()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:Math.random()*2+1,s:Math.random()*0.8+0.2}));
+(function a(){x.clearRect(0,0,c.width,c.height);pts.forEach(p=>{p.y+=p.s;if(p.y>c.height)p.y=-5;x.fillStyle='rgba(255,255,255,.8)';x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill();});requestAnimationFrame(a)})();
+</script></body></html>
